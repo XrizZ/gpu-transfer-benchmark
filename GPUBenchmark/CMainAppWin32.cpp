@@ -307,7 +307,7 @@ CMainApp::CMainApp()
 		m_status = "Default image dimensions exceed the supported texture size";
 	}
 	else
-		m_status = "Default image testImage.tga could not be loaded";
+		m_status = "Default image testImage.jpg could not be loaded";
 	CalcTextureDimensions();
 }
 

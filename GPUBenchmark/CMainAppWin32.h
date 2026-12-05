@@ -102,7 +102,7 @@ public:
 	int m_numTextures = 0;
 	GLenum m_pixelFormat = GL_RGB;
 	int m_bufferSize = 0;
-	std::wstring m_imagePath = L"testImage.tga";
+	std::wstring m_imagePath = L"testImage.jpg";
 	std::string m_status = "Ready";
 
 private:
