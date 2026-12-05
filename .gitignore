@@ -1,0 +1,35 @@
+# Visual Studio user settings and generated databases
+.vs/
+*.sdf
+*.suo
+*.user
+/ipch/
+
+# Build outputs and intermediate files
+/Debug/
+/Release/
+/x64/
+/GLCopyTest/Debug/
+/GLCopyTest/Release/
+/GLCopyTest/x64/
+/GLCopyTest/GLCopyTest/Debug/
+/GLCopyTest/GLCopyTest/Release/
+/GLCopyTest/GLCopyTest/x64/
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.res
+*.exp
+*.iobj
+*.ipdb
+*.recipe
+*.tlog/
+*.log
+
+# Locally installed vcpkg dependencies
+vcpkg_installed/
+
+# Generated application settings and benchmark exports
+imgui.ini
+GPU-transfer-comparison.csv

@@ -1,0 +1,8 @@
+<Project>
+  <ItemDefinitionGroup>
+	<ClCompile>
+	  <LanguageStandard>stdcpp23</LanguageStandard>
+	  <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory)..\vcpkg_installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+	</ClCompile>
+  </ItemDefinitionGroup>
+</Project>

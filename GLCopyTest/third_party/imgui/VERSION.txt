@@ -1,0 +1,4 @@
+Dear ImGui v1.93.1
+
+Pinned upstream release: https://github.com/ocornut/imgui/releases/tag/v1.93.1
+Integrated sources: core, Win32 platform backend, and OpenGL3 renderer backend.
